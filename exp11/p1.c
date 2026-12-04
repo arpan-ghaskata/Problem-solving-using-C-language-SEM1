@@ -1,0 +1,32 @@
+// MADE BY : GHASATA ARPAN DHIRUBHAI
+// ROLL NO. : IT149
+// DIVISION : F
+// BATCH : F3
+// COLLEGE : DHARMSINH DESAI UNIVERSITY
+
+#include <stdio.h>
+
+void swap(int *a, int *b)
+{
+    int temp;
+
+    temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d%d", &a, &b);
+
+    printf("\nBefore swapping: %d %d", a, b);
+
+    swap(&a, &b);
+
+    printf("\nAfter swapping: %d %d", a, b);
+
+    return 0;
+}
